@@ -1,0 +1,9 @@
+title: OpenFAST con Python
+author: OpenFAST Python PhD Course contributors
+only_build_toc_files: true
+exclude_patterns: [".venv", ".pytest_cache", "_build", "models", "results"]
+execute:
+  execute_notebooks: "off"
+sphinx:
+  config:
+    language: es

@@ -1,0 +1,26 @@
+# Índice de lecciones
+
+- [01. Instalación y entorno reproducible](lessons/module_01/01_instalacion_y_entorno_reproducible.ipynb) — 60 min
+- [02. Anatomía de los archivos de OpenFAST](lessons/module_01/02_anatomia_de_los_archivos_de_openfast.ipynb) — 45 min
+- [03. Primera simulación OpenFAST desde Python](lessons/module_01/03_primera_simulacion_openfast_desde_python.ipynb) — 45 min
+- [04. Lectura de resultados y primeros gráficos](lessons/module_01/04_lectura_de_resultados_y_primeros_graficos.ipynb) — 30 min
+- [05. Aerodinámica: potencia, empuje y pitch](lessons/module_02/05_aerodinamica_potencia,_empuje_y_pitch.ipynb) — 45 min
+- [06. Estructura: torre, palas y tren de potencia](lessons/module_02/06_estructura_torre,_palas_y_tren_de_potencia.ipynb) — 45 min
+- [07. Perturbaciones: viento uniforme y ráfagas](lessons/module_02/07_perturbaciones_viento_uniforme_y_rafagas.ipynb) — 45 min
+- [08. Campañas de casos y automatización](lessons/module_02/08_campañas_de_casos_y_automatizacion.ipynb) — 45 min
+- [09. Regiones operativas y control de pitch/torque](lessons/module_03/09_regiones_operativas_y_control_de_pitchtorque.ipynb) — 45 min
+- [10. Baseline ROSCO](lessons/module_03/10_baseline_rosco.ipynb) — 45 min
+- [11. Respuesta temporal ante cambios de viento](lessons/module_03/11_respuesta_temporal_ante_cambios_de_viento.ipynb) — 45 min
+- [12. Métricas de regulación y cargas](lessons/module_03/12_metricas_de_regulacion_y_cargas.ipynb) — 45 min
+- [13. Experimentos para identificación](lessons/module_04/13_experimentos_para_identificacion.ipynb) — 45 min
+- [14. Identificación de modelos ARX](lessons/module_04/14_identificacion_de_modelos_arx.ipynb) — 45 min
+- [15. Redes neuronales para dinámica de turbina](lessons/module_04/15_redes_neuronales_para_dinamica_de_turbina.ipynb) — 45 min
+- [16. Validación temporal y predicción multistep](lessons/module_04/16_validacion_temporal_y_prediccion_multistep.ipynb) — 45 min
+- [17. Arquitecturas de control externo](lessons/module_05/17_arquitecturas_de_control_externo.ipynb) — 45 min
+- [18. MPC-ARX y restricciones](lessons/module_05/18_mpc-arx_y_restricciones.ipynb) — 45 min
+- [19. MPC neuronal: formulación y coste](lessons/module_05/19_mpc_neuronal_formulacion_y_coste.ipynb) — 45 min
+- [20. Primer experimento en lazo cerrado](lessons/module_05/20_primer_experimento_en_lazo_cerrado.ipynb) — 45 min
+- [21. Turbulencia, semillas y robustez](lessons/module_06/21_turbulencia,_semillas_y_robustez.ipynb) — 45 min
+- [22. Cargas mecánicas y fatiga](lessons/module_06/22_cargas_mecanicas_y_fatiga.ipynb) — 45 min
+- [23. Optimización multiobjetivo](lessons/module_06/23_optimizacion_multiobjetivo.ipynb) — 45 min
+- [24. Proyecto final: campaña reproducible](lessons/module_06/24_proyecto_final_campaña_reproducible.ipynb) — 45 min

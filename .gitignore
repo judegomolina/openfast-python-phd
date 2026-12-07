@@ -1,0 +1,16 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+.pytest_cache/
+results/*
+!results/.gitkeep
+models/*
+!models/README.md
+.env
+*.out
+*.outb
+*.sum
+
+_build/
+*.egg-info/

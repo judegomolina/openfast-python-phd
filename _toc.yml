@@ -1,0 +1,43 @@
+format: jb-book
+root: book_intro
+parts:
+  - caption: 1. Fundamentos
+    chapters:
+      - file: "lessons/module_01/01_instalacion_y_entorno_reproducible"
+      - file: "lessons/module_01/02_anatomia_de_los_archivos_de_openfast"
+      - file: "lessons/module_01/03_primera_simulacion_openfast_desde_python"
+      - file: "lessons/module_01/04_lectura_de_resultados_y_primeros_graficos"
+  - caption: 2. Física y automatización
+    chapters:
+      - file: "lessons/module_02/05_aerodinamica_potencia,_empuje_y_pitch"
+      - file: "lessons/module_02/06_estructura_torre,_palas_y_tren_de_potencia"
+      - file: "lessons/module_02/07_perturbaciones_viento_uniforme_y_rafagas"
+      - file: "lessons/module_02/08_campañas_de_casos_y_automatizacion"
+  - caption: 3. Control de referencia
+    chapters:
+      - file: "lessons/module_03/09_regiones_operativas_y_control_de_pitchtorque"
+      - file: "lessons/module_03/10_baseline_rosco"
+      - file: "lessons/module_03/11_respuesta_temporal_ante_cambios_de_viento"
+      - file: "lessons/module_03/12_metricas_de_regulacion_y_cargas"
+  - caption: 4. Identificación
+    chapters:
+      - file: "lessons/module_04/13_experimentos_para_identificacion"
+      - file: "lessons/module_04/14_identificacion_de_modelos_arx"
+      - file: "lessons/module_04/15_redes_neuronales_para_dinamica_de_turbina"
+      - file: "lessons/module_04/16_validacion_temporal_y_prediccion_multistep"
+  - caption: 5. Control predictivo
+    chapters:
+      - file: "lessons/module_05/17_arquitecturas_de_control_externo"
+      - file: "lessons/module_05/18_mpc-arx_y_restricciones"
+      - file: "lessons/module_05/19_mpc_neuronal_formulacion_y_coste"
+      - file: "lessons/module_05/20_primer_experimento_en_lazo_cerrado"
+  - caption: 6. Investigación
+    chapters:
+      - file: "lessons/module_06/21_turbulencia,_semillas_y_robustez"
+      - file: "lessons/module_06/22_cargas_mecanicas_y_fatiga"
+      - file: "lessons/module_06/23_optimizacion_multiobjetivo"
+      - file: "lessons/module_06/24_proyecto_final_campaña_reproducible"
+  - caption: Guías de investigación
+    chapters:
+      - file: docs/architecture
+      - file: docs/experiments
