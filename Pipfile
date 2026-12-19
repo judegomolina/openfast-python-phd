@@ -1,0 +1,14 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+openfast-python-phd-course = {extras = ["lessons"], path = ".", editable = true}
+openfast-toolbox = {git = "https://github.com/OpenFAST/openfast_toolbox.git"}
+
+[dev-packages]
+
+[requires]
+python_version = "3.14"
+python_full_version = "3.14.5"
